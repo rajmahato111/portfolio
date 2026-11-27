@@ -1,15 +1,15 @@
 export const Bio = {
   name: "Raj Kumar Mahto",
   roles: [
+    "AI Engineer",
     "Full Stack AI Engineer",
-    "Generative AI Engineer",
     "RAG & Agentic AI Engineer",
-    "LLM Inference Engineer",
+    "LLM Systems Engineer",
     "AI Infrastructure Engineer",
   ],
   description:
-    "Full Stack AI Engineer with 6+ years of experience building production LLM, RAG, and agentic AI systems across automotive, healthcare, fintech, and enterprise platforms. Recent work spans distributed GPU orchestration, multi-agent scheduling, and high-scale RAG pipelines serving 100K+ queries/day. Deep expertise with vLLM, Ray, Kubernetes, LangGraph, and cloud-native AI infrastructure on AWS, Azure, and GCP.",
-  location: "Greater Phoenix Area, AZ",
+    "AI Engineer with experience building production LLM, RAG, and agentic systems across healthcare, fintech, and enterprise environments. Designed an AWS EKS RAG service for 33M+ ERP records, serving 100K+ daily queries at sub-second p99 latency, alongside GPU infrastructure and multi-agent platforms.",
+  location: "Phoenix, AZ",
   phone: "+1-623-445-1844",
   email: "rajmahato111@gmail.com",
   github: "https://github.com/rajmahato111",
@@ -89,6 +89,20 @@ const icon = {
   figma: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/figma/figma-original.svg",
   playwright: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/playwright/playwright-original.svg",
   jenkins: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jenkins/jenkins-original.svg",
+
+  csharp: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-original.svg",
+  angular: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/angularjs/angularjs-original.svg",
+  dotnet: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dotnetcore/dotnetcore-original.svg",
+  dynamodb: "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%23405a86'/><text x='32' y='40' text-anchor='middle' font-family='Arial,sans-serif' font-size='11' font-weight='700' fill='white'>DDB</text></svg>",
+  milvus: "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%2300a1ea'/><text x='32' y='40' text-anchor='middle' font-family='Arial,sans-serif' font-size='12' font-weight='700' fill='white'>Milvus</text></svg>",
+  faiss: "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%231877F2'/><text x='32' y='40' text-anchor='middle' font-family='Arial,sans-serif' font-size='14' font-weight='700' fill='white'>FAISS</text></svg>",
+  sglang: "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%2300c853'/><text x='32' y='40' text-anchor='middle' font-family='Arial,sans-serif' font-size='12' font-weight='700' fill='white'>SGLang</text></svg>",
+  llamaindex: "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%23f97316'/><text x='32' y='40' text-anchor='middle' font-family='Arial,sans-serif' font-size='11' font-weight='700' fill='white'>Llama</text></svg>",
+  rabbitmq: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/rabbitmq/rabbitmq-original.svg",
+  cursoride: "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%23000000'/><text x='32' y='40' text-anchor='middle' font-family='Arial,sans-serif' font-size='14' font-weight='700' fill='white'>Cursor</text></svg>",
+  claudecode: "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%23d4a27f'/><text x='32' y='40' text-anchor='middle' font-family='Arial,sans-serif' font-size='12' font-weight='700' fill='white'>Claude</text></svg>",
+  copilot: "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%2324282f'/><text x='32' y='40' text-anchor='middle' font-family='Arial,sans-serif' font-size='11' font-weight='700' fill='white'>Copilot</text></svg>",
+  agentic: "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%237c3aed'/><text x='32' y='40' text-anchor='middle' font-family='Arial,sans-serif' font-size='11' font-weight='700' fill='white'>Agent</text></svg>",
 };
 
 export const skills = [
@@ -97,109 +111,100 @@ export const skills = [
     skills: [
       { name: "LLM", image: icon.llm },
       { name: "RAG", image: icon.rag },
+      { name: "Agentic AI", image: icon.agentic },
+      { name: "Multi-Agent Systems", image: icon.langgraph },
       { name: "LangChain", image: icon.langchain },
       { name: "LangGraph", image: icon.langgraph },
+      { name: "LangSmith", image: icon.langsmith },
       { name: "crewAI", image: icon.crewai },
-      { name: "OpenAI SDK", image: icon.openai },
-      { name: "Anthropic SDK", image: icon.anthropic },
+      { name: "LlamaIndex", image: icon.llamaindex },
+      { name: "OpenAI", image: icon.openai },
       { name: "Hugging Face", image: icon.huggingface },
       { name: "PyTorch", image: icon.pytorch },
       { name: "scikit-learn", image: icon.sklearn },
       { name: "vLLM", image: icon.vllm },
+      { name: "SGLang", image: icon.sglang },
       { name: "Ray", image: icon.ray },
       { name: "MCP", image: icon.mcp },
       { name: "MLflow", image: icon.mlflow },
-      { name: "LangSmith", image: icon.langsmith },
-      { name: "Fine-tuning", image: icon.vllm },
+      { name: "Fine-Tuning", image: icon.vllm },
+      { name: "LLMOps", image: icon.mlflow },
+      { name: "Prompt Engineering", image: icon.llm },
       { name: "Pinecone", image: icon.pinecone },
       { name: "ChromaDB", image: icon.chromadb },
+      { name: "FAISS", image: icon.faiss },
+      { name: "Milvus", image: icon.milvus },
+      { name: "pgvector", image: icon.pgvector },
     ],
   },
   {
     title: "Programming Languages",
     skills: [
       { name: "Python", image: icon.python },
+      { name: "Go", image: icon.go },
       { name: "TypeScript", image: icon.typescript },
       { name: "JavaScript", image: icon.javascript },
-      { name: "Go", image: icon.go },
-      { name: "SQL", image: icon.sql },
       { name: "Java", image: icon.java },
+      { name: "C#", image: icon.csharp },
     ],
   },
   {
-    title: "Frontend",
-    skills: [
-      { name: "React", image: icon.react },
-      { name: "Next.js", image: icon.nextjs },
-      { name: "GraphQL", image: icon.graphql },
-    ],
-  },
-  {
-    title: "Backend & Frameworks",
+    title: "Frameworks & Libraries",
     skills: [
       { name: "FastAPI", image: icon.fastapi },
       { name: "Pydantic", image: icon.pydantic },
       { name: "Node.js", image: icon.nodejs },
-      { name: "Express.js", image: icon.express },
-      { name: "Prisma", image: icon.prisma },
+      { name: "React", image: icon.react },
+      { name: "Next.js", image: icon.nextjs },
+      { name: "Angular", image: icon.angular },
+      { name: ".NET", image: icon.dotnet },
       { name: "Spring Boot", image: icon.spring },
-      { name: "Django", image: icon.django },
-      { name: "Flask", image: icon.flask },
+      { name: "GraphQL", image: icon.graphql },
     ],
   },
   {
     title: "Cloud & Infrastructure",
     skills: [
       { name: "AWS", image: icon.aws },
-      { name: "EKS", image: icon.aws },
-      { name: "Lambda", image: icon.aws },
-      { name: "S3", image: icon.aws },
-      { name: "RDS", image: icon.aws },
       { name: "GCP", image: icon.gcp },
       { name: "Azure", image: icon.azure },
       { name: "Docker", image: icon.docker },
-      { name: "Docker Compose", image: icon.compose },
       { name: "Kubernetes", image: icon.kubernetes },
       { name: "Terraform", image: icon.terraform },
-      { name: "GitHub Actions", image: icon.githubactions },
-      { name: "ArgoCD", image: icon.argo },
-      { name: "Ansible", image: icon.ansible },
+      { name: "MLflow", image: icon.mlflow },
       { name: "CI/CD", image: icon.cicd },
+      { name: "Git", image: icon.git },
+      { name: "Linux", image: icon.linux },
+      { name: "Prometheus", image: icon.prometheus },
+      { name: "Grafana", image: icon.grafana },
+      { name: "OpenTelemetry", image: icon.otel },
+      { name: "ArgoCD", image: icon.argo },
+      { name: "Kafka", image: icon.kafka },
+      { name: "RabbitMQ", image: icon.rabbitmq },
     ],
   },
   {
     title: "Databases",
     skills: [
       { name: "PostgreSQL", image: icon.postgres },
-      { name: "pgvector", image: icon.pgvector },
-      { name: "Redis", image: icon.redis },
-      { name: "MongoDB", image: icon.mongodb },
       { name: "MySQL", image: icon.mysql },
-      { name: "ChromaDB", image: icon.chromadb },
+      { name: "MongoDB", image: icon.mongodb },
+      { name: "DynamoDB", image: icon.dynamodb },
+      { name: "Redis", image: icon.redis },
       { name: "Pinecone", image: icon.pinecone },
+      { name: "ChromaDB", image: icon.chromadb },
+      { name: "FAISS", image: icon.faiss },
+      { name: "Milvus", image: icon.milvus },
+      { name: "pgvector", image: icon.pgvector },
     ],
   },
   {
-    title: "Tools & Observability",
+    title: "AI-assisted Development",
     skills: [
-      { name: "Git", image: icon.git },
-      { name: "GitHub", image: icon.github },
-      { name: "Linux", image: icon.linux },
-      { name: "Kafka", image: icon.kafka },
-      { name: "OpenTelemetry", image: icon.otel },
-      { name: "Prometheus", image: icon.prometheus },
-      { name: "Grafana", image: icon.grafana },
-      { name: "SonarQube", image: icon.sonarqube },
-      { name: "Apache Superset", image: icon.superset },
-      { name: "Playwright", image: icon.playwright },
-      { name: "tree-sitter", image: icon.treesitter },
-      { name: "VS Code", image: icon.vscode },
-      { name: "Postman", image: icon.postman },
-      { name: "Swagger", image: icon.swagger },
-      { name: "Jira", image: icon.jira },
-      { name: "Bitbucket", image: icon.bitbucket },
-      { name: "Figma", image: icon.figma },
-      { name: "Jenkins", image: icon.jenkins },
+      { name: "Cursor", image: icon.cursoride },
+      { name: "Claude Code", image: icon.claudecode },
+      { name: "GitHub Copilot", image: icon.copilot },
+      { name: "Prompt Engineering", image: icon.llm },
     ],
   },
 ];
@@ -209,20 +214,24 @@ export const experiences = [
     id: 0,
     img: `${process.env.PUBLIC_URL}/bill-luke-logo.png`,
     role: "Full Stack AI Engineer",
-    company: "Bill Luke Automotive Dealerships",
+    company: "Bill Luke Automotive",
     date: "Sep 2026 - Present",
     desc: `
-      ● Full Stack AI Engineer focused on Generative AI, RAG, agentic systems, and LLM inference infrastructure for automotive dealership operations.
+      ● Built a multi-agent vehicle sourcing platform using Python and LangGraph across 10 marketplaces, automating listing discovery, seller engagement, and appointment scheduling to reduce acquisition turnaround from ~7 days to 1–2 days.
+      ● Engineered an LLM-based vehicle valuation system that reduced appraisal time from 30 minutes to under 1 minute by analyzing 100K historical dealership records and market data from MarketCheck, KBB, MMR, and Carfax.
+      ● Developed a RAG-powered knowledge assistant serving 200 active users across 4 dealerships and 6 departments, delivering cited answers from 100 SOPs and 80 training transcripts with 0.95 faithfulness and 0.90 answer relevance.
+      ● Architected an AWS Databricks Lakehouse integrating 10 data sources using PySpark, Delta Lake, Auto Loader, and Unity Catalog, with governed Bronze/Silver/Gold pipelines for vehicle appraisal, dealership reporting, and operational analytics.
+      ● Implemented a learning management system for ~450 employees across 4 dealerships and 6 departments, automating SOP-based onboarding, course assignments, assessments, progress tracking, and certification workflows.
     `,
     skills: [
-      "Generative AI",
+      "Python",
+      "LangGraph",
       "RAG",
-      "Agentic AI",
-      "LLM Inference",
-      "vLLM",
-      "Ray",
-      "Kubernetes",
-      "Full Stack",
+      "LLM",
+      "AWS",
+      "Databricks",
+      "PySpark",
+      "Delta Lake",
     ],
   },
   {
@@ -232,41 +241,44 @@ export const experiences = [
     company: "Pebl",
     date: "Jan 2026 - Sep 2026",
     desc: `
-      ● Architected a distributed GPU marketplace using Go, TypeScript, and AWS across 10+ GPU providers, cutting provisioning time from ~12 min to under 60 sec at 99.9% availability.
-      ● Engineered a predictive inference load balancer with a Hugging Face Transformers LoRA-tuned RoBERTa model (MLflow tracking) to estimate request token length, improving average GPU utilization by ~30%.
-      ● Built a 0-to-1 multi-agent GPU selection and scheduling system with LangGraph and crewAI, integrating OpenAI and Anthropic APIs via MCP, automating optimal GPU assignment for 80% of requests and saving ~15 engineer-hours/week.
-      ● Implemented an agent observability pipeline with LangSmith for trace logging, tool-call retries, and failure-mode analysis, reducing agentic workflow debugging time by ~40%.
-      ● Engineered an ML-driven GPU performance prediction model with scikit-learn, cutting pre-deployment benchmarking cost by ~60% and evaluation cycles from 3 days to 4 hours.
-      ● Launched a production LLM fine-tuning platform supporting SFT and DPO with Ray-based distributed GPU orchestration, raising GPU utilization from ~70% to 90-95%.
+      ● Architected a distributed GPU marketplace using Python, Go, TypeScript, React.js, Next.js, and AWS across 10+ GPU providers, reducing provisioning time from ~12 min to under 60 sec at 99.9% availability across 10K+ monthly provisioning events.
+      ● Designed Python FastAPI microservices for AI infrastructure APIs, enabling faster GPU provisioning and maintaining API reliability across Kubernetes clusters.
+      ● Launched an LLM fine-tuning platform for one-click SFT and DPO with VRAM prediction and Ray-based distributed GPU orchestration, serving 10K+ active users and raising GPU utilization from ~70% to 90-95%.
+      ● Engineered a predictive inference load balancer for open-source models (Qwen, Llama, DeepSeek, GLM, Mistral) using a LoRA-tuned RoBERTa model with MLflow tracking, improving average GPU utilization by ~30%.
+      ● Built a multi-agent GPU selection and scheduling system with LangGraph and CrewAI, integrating OpenAI and Anthropic APIs via MCP, automating GPU assignment for 80% of requests and saving ~15 engineer-hours/week.
+      ● Implemented a LangSmith observability pipeline for LangGraph workflows, reducing agentic workflow debugging time by ~40%.
+      ● Engineered an ML-driven GPU performance prediction model with scikit-learn, cutting pre-deployment benchmarking costs by ~60% and evaluation cycles from 3 days to 4 hours.
+      ● Adopted Cursor, Claude Code, and GitHub Copilot for pair programming, refactoring, and documentation to accelerate production AI infrastructure delivery.
     `,
     skills: [
+      "Python",
+      "Go",
+      "TypeScript",
+      "FastAPI",
       "LangGraph",
       "crewAI",
       "MCP",
+      "Ray",
       "LoRA",
       "MLflow",
-      "Ray",
-      "Go",
-      "TypeScript",
       "AWS",
+      "Kubernetes",
       "LangSmith",
-      "scikit-learn",
-      "SFT",
-      "DPO",
     ],
   },
   {
     id: 2,
     img: `${process.env.PUBLIC_URL}/infor-logo.png`,
     role: "AI Engineer",
-    company: "Infor",
-    date: "May 2025 - Aug 2025",
+    company: "Infor US LLC",
+    date: "May 2025 - Dec 2025",
     desc: `
-      ● Architected and deployed a FastAPI + LangChain orchestration layer using GPT-4 and ChromaDB for retrieval-augmented insights on 33M+ ERP transactions.
-      ● Automated enterprise data-readiness scoring for completeness, accuracy, and timeliness, cutting manual validation by 40%.
-      ● Optimized RAG retrieval and embedding caching, reducing response latency by 35% and LLM inference cost through token-efficient context generation.
-      ● Integrated Grafana and OpenTelemetry monitoring for uptime, latency, and API throughput across production clusters.
-      ● Deployed containerized microservices on AWS EKS with CI/CD automation, secret management, and autoscaling for high availability.
+      ● Architected a scalable RAG service on AWS EKS (Python, FastAPI, LangChain, GPT-4, ChromaDB) providing natural-language access to 33M+ ERP records at 100K+ queries/day with sub-second p99 latency.
+      ● Built an offline LLM evaluation pipeline using LangSmith and RAGAS measuring retrieval accuracy, faithfulness, and hallucination rate across prompt and model versions.
+      ● Designed a two-tier embedding and retrieval cache (Redis + in-memory) reducing p50 latency by 35%, cutting LLM API spend by $12K/year, and sustaining 99.5% retrieval accuracy at peak load.
+      ● Engineered data-readiness scoring across 33M+ records, reducing manual validation time by 40%.
+      ● Deployed Grafana and OpenTelemetry to monitor inference latency, throughput, and token usage, reducing mean time to resolution for production incidents by ~50%.
+      ● Integrated Cursor, Claude Code, and GitHub Copilot into daily development workflows to accelerate RAG prototyping and production releases.
     `,
     skills: [
       "Python",
@@ -275,9 +287,9 @@ export const experiences = [
       "GPT-4",
       "ChromaDB",
       "AWS EKS",
-      "Docker",
-      "Kubernetes",
-      "Terraform",
+      "Redis",
+      "LangSmith",
+      "RAGAS",
       "Grafana",
       "OpenTelemetry",
     ],
@@ -285,72 +297,70 @@ export const experiences = [
   {
     id: 3,
     img: `${process.env.PUBLIC_URL}/deloitte-logo.png`,
-    role: "Software Engineer (AI & Cloud Systems)",
+    role: "Software Engineer - AI & Cloud Systems",
     company: "Deloitte",
     date: "Apr 2022 - Aug 2024",
     desc: `
-      ● Architected an event-driven microservices platform handling 10K+ clinical trial records with 99.9% uptime on TypeScript/Node.js and AWS Lambda.
-      ● Developed an AI-driven document compliance agent using GPT-4, RAG, and LangChain, increasing reviewer throughput by 35%.
-      ● Built agentic workflow automation with AWS Lambda and LangChain for validation and audit generation, cutting manual checks by 40%.
-      ● Implemented Apache Superset dashboards (Python + SQL), saving $15K annually and improving trial and logistics visibility.
-      ● Integrated SonarQube security gates into CI/CD, reducing code complexity by 35% and duplication by 20% under HIPAA constraints.
+      ● Developed Azure-based solutions using React.js, Next.js, Node.js, and MongoDB supporting clinical trial operations, regulatory compliance, and data management across the drug development lifecycle.
+      ● Developed a microservices platform handling 10,000+ clinical trial records with 99.9% uptime and Kafka event-driven synchronization across regulatory systems.
+      ● Implemented a document compliance agent using GPT-4 and RAG to summarize and cross-reference regulatory reports, increasing reviewer throughput by 35%.
+      ● Built Python, LangChain, pgvector, and AWS Lambda automation workflows to route data-validation tasks and generate audit summaries for 10K–100K records/day, accelerating completion by 30%.
+      ● Designed and secured Python REST APIs with PostgreSQL under HIPAA, integrating SonarQube quality gates to reduce code complexity by 35% and duplication by 20%.
+      ● Implemented real-time KPI dashboards with Apache Superset and SQL, saving $15K annually in licensing costs.
     `,
     skills: [
-      "TypeScript",
+      "React.js",
+      "Next.js",
       "Node.js",
-      "AWS Lambda",
+      "MongoDB",
+      "Azure",
+      "Kafka",
       "GPT-4",
-      "LangChain",
       "RAG",
+      "LangChain",
+      "pgvector",
+      "AWS Lambda",
       "PostgreSQL",
-      "Apache Superset",
       "HIPAA",
-      "SonarQube",
+      "Apache Superset",
     ],
   },
   {
     id: 4,
     img: `${process.env.PUBLIC_URL}/datamatics-logo.png`,
-    role: "Software Engineer (Backend & API Development)",
+    role: "Software Engineer",
     company: "Datamatics",
     date: "Mar 2021 - Mar 2022",
     desc: `
-      ● Developed Node.js and Express microservices for customer and loan workflows, improving API latency by 40% and reducing manual onboarding by 90%.
-      ● Optimized PostgreSQL and Redis caching, cutting response times 65% while sustaining 50K+ transactions/day.
-      ● Prototyped an AI-assisted support engine with Python and OpenAI for automated customer query classification.
-      ● Implemented CI/CD with Docker and Jenkins, improving deployment efficiency by 30% at 99.9% uptime.
-      ● Delivered PCI-DSS compliant payment APIs with high reliability under load.
+      ● Engineered backend services in Python, JavaScript, React.js, and Node.js for a fintech platform serving 1M+ users, including REST APIs connecting workflows with AI/ML services; reduced API latency by 40% and automated client onboarding by 90%.
+      ● Optimized SQL queries and Redis caching strategies, reducing response times by 65% and enabling 50K+ transactions/day.
+      ● Delivered secure payment integration APIs using GraphQL with PCI-DSS compliance and zero security incidents.
     `,
     skills: [
-      "Node.js",
-      "Express.js",
-      "PostgreSQL",
-      "Redis",
       "Python",
-      "OpenAI API",
-      "Docker",
-      "Jenkins",
+      "JavaScript",
+      "React.js",
+      "Node.js",
+      "Redis",
+      "GraphQL",
       "PCI-DSS",
     ],
   },
   {
     id: 5,
-    img: `${process.env.PUBLIC_URL}/hexagon-logo.png`,
-    role: "Software Engineer (Java Full Stack / Backend)",
-    company: "Hexagon Global",
+    img: `${process.env.PUBLIC_URL}/hexagram-logo.png`,
+    role: "Associate Software Engineer",
+    company: "Hexagram Fintech Pvt Ltd",
     date: "Aug 2019 - Mar 2021",
     desc: `
-      ● Developed a modular Report Designer with Java, Spring Boot, and Angular, reducing report creation from 3 hours to 30 minutes.
-      ● Engineered REST APIs and microservices for data ingestion and reporting, improving throughput by 25%.
-      ● Optimized PostgreSQL and MySQL queries, cutting latency by 40% and lowering RDS costs by 20%.
-      ● Automated CI/CD with Docker and Kubernetes, shortening release cycles by 30%.
+      ● Built an internal Report Designer using Java, Spring Boot, and React, cutting report creation time from 4 hours to 30 minutes.
+      ● Optimized fintech data ingestion and API layers to collect, validate, and transform 100K–1M financial records for analytics and ML workflows, increasing backend throughput by 25%.
+      ● Automated CI/CD pipelines with Docker and Kubernetes, reducing deployment time by 30%.
     `,
     skills: [
       "Java",
       "Spring Boot",
-      "Angular",
-      "PostgreSQL",
-      "MySQL",
+      "React",
       "Docker",
       "Kubernetes",
       "CI/CD",
@@ -363,40 +373,37 @@ export const education = [
     id: 1,
     img: "https://upload.wikimedia.org/wikipedia/en/a/a1/Arizona_State_University_seal.svg",
     school: "Arizona State University",
-    date: "2024 - 2026",
+    date: "Aug 2024 - May 2026",
     gpa: "GPA: 4.0 / 4.0",
-    desc: "M.S. in Data Science, Analytics and Engineering focused on applied machine learning, large-scale data processing, and AI-driven system design.",
-    degree: "M.S., Data Science, Analytics and Engineering",
+    desc: "M.S. Data Science, Analytics, and Engineering.",
+    degree: "M.S. Data Science, Analytics, and Engineering",
   },
   {
     id: 2,
     img: "https://upload.wikimedia.org/wikipedia/en/a/a0/Visvesvaraya_Technological_University_logo.png",
-    school: "Atria Institute of Technology (VTU)",
-    date: "2014 - 2018",
+    school: "Visvesvaraya Technological University",
+    date: "Aug 2014 - May 2018",
     gpa: "GPA: 3.5 / 4.0",
-    desc: "B.E. in Computer Science with foundation in software engineering, algorithms, full-stack development, and scalable web application design.",
-    degree: "B.E., Computer Science",
+    desc: "B.E. in Computer Science & Engineering.",
+    degree: "B.E. in Computer Science & Engineering",
   },
 ];
 
 export const projects = [
   {
     id: 0,
-    title: "Evidence Locker – AI Compliance Evidence Management",
+    title: "Evidence Locker – AI-Powered Evidence Management",
     date: "2026",
     description:
-      `● Engineered a Next.js 15, PostgreSQL, and Prisma application classifying compliance evidence against NIST SP 800-53 controls using Claude Sonnet with structured outputs.
-● Utilized prompt caching to slash repeated token costs by 60% and built an async Postgres queue (SELECT FOR UPDATE SKIP LOCKED) to ensure audit trail immutability.
-● Playwright end-to-end coverage, GitHub Actions CI, and single-command Docker Compose setup.`,
+      `● Built an AI-powered evidence management platform using Next.js, TypeScript, PostgreSQL, Prisma, Docker, and Anthropic Claude to automate classification of 20+ NIST SP 800-53 security controls through asynchronous background workers, human-in-the-loop validation, and immutable audit trails.`,
     image: `${process.env.PUBLIC_URL}/projects/evidence-locker.png`,
     tags: [
-      "Next.js 15",
+      "Next.js",
+      "TypeScript",
       "PostgreSQL",
       "Prisma",
-      "Claude Sonnet",
-      "Playwright",
-      "Docker Compose",
-      "GitHub Actions",
+      "Docker",
+      "Anthropic Claude",
     ],
     category: "web app",
     github: "https://github.com/rajmahato111/evidence-locker",
@@ -415,18 +422,16 @@ export const projects = [
     title: "Code Quality Intelligence Agent",
     date: "2025",
     description:
-      `● Built a multi-language codebase analysis agent parsing AST structures with tree-sitter, enabling scope-aware context retrieval beyond standard fixed-window chunking.
-● Integrated six parallel static analysis engines (security, performance, complexity) orchestrated via FastAPI, CLI, and React UI.`,
+      `● Built an AI-driven, multilingual code analysis agent that analyzed 10,000+ codebases, using a RAG pipeline (LangChain and ChromaDB) for contextual codebase Q&A. A FastAPI backend and a React dashboard surfaced security, performance, and maintainability findings.`,
     image:
       "https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png",
     tags: [
       "Python",
+      "LangChain",
+      "ChromaDB",
       "FastAPI",
       "React",
-      "tree-sitter",
-      "CLI",
-      "Static Analysis",
-      "LLM",
+      "RAG",
     ],
     category: "web app",
     github: "https://github.com/rajmahato111/Code-Quality-Intelligence-Agent",

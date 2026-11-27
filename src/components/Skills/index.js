@@ -124,7 +124,7 @@ const Skills = () => {
       <Wrapper>
         <Title>Skills</Title>
         <Desc>
-          Skills aligned with my resume across AI/ML, languages, frameworks, cloud infrastructure, databases, and observability.
+          Skills from my resume across AI/ML, languages, frameworks, cloud infrastructure, databases, and AI-assisted development.
         </Desc>
         <SkillsContainer>
           {skills.map((skill, idx) => (
